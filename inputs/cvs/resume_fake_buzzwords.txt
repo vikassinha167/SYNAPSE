@@ -1,0 +1,29 @@
+Name: John Doe
+
+Profile:
+Highly motivated AI, Big Data, Cloud, Blockchain, DevOps engineer with
+expertise across multiple domains.
+
+Skills:
+- Python
+- Spark
+- Hadoop
+- Airflow
+- AWS
+- Kubernetes
+- Terraform
+- Machine Learning
+- Deep Learning
+- Generative AI
+- Blockchain
+- Web3
+
+Experience:
+Software Engineer – Startup (2022–Present)
+Worked on multiple projects across data, AI, and cloud.
+
+Total Experience:
+- 6 years
+
+Relevant Experience:
+- 5 year

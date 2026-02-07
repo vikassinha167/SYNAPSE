@@ -1,0 +1,34 @@
+rules:
+  - id: EXP_BOOST_01
+    name: Experience Advantage Boost
+    type: additive
+    priority: 1
+    rationale: >
+      Candidates with substantially higher experience than required
+      should be rewarded to account for leadership and depth.
+    condition:
+      resume_experience_min_gap: 5
+    effect:
+      score_boost: 0.15
+    confidence: 0.9
+
+  - id: SENIOR_RELAX_01
+    name: Senior Candidate Relaxation
+    type: additive
+    priority: 2
+    rationale: >
+      Senior candidates may not match all skills exactly but compensate
+      with experience and adaptability.
+    condition:
+      senior_years_threshold: 12
+    effect:
+      score_boost: 0.10
+    confidence: 0.85
+
+bias_protection:
+  forbidden_fields:
+    - gender
+    - age
+    - marital_status
+    - religion
+    - ethnicity

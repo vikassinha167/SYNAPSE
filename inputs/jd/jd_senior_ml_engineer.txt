@@ -1,0 +1,31 @@
+Job Title: Senior Machine Learning Engineer
+
+Location: Remote / India
+
+We are looking for a Senior Machine Learning Engineer to design, build, and deploy
+scalable AI and ML solutions in production environments.
+
+Key Responsibilities:
+- Design and implement machine learning pipelines end-to-end
+- Work with structured and unstructured data
+- Deploy ML models into production using MLOps best practices
+- Collaborate with data scientists, product managers, and engineers
+- Ensure model explainability, fairness, and robustness
+
+Required Skills:
+- Strong experience in Python
+- Hands-on experience with Machine Learning and Deep Learning
+- Experience with NLP and embedding-based models
+- Experience with Generative AI or LLMs
+
+Nice to Have:
+- Knowledge of Responsible AI or Explainable AI techniques
+- Experience with vector databases
+- Familiarity with rule-based or symbolic systems
+- Familiarity with MLOps concepts (CI/CD, model monitoring)
+- Experience with cloud or on-prem model deployment
+- Understanding of data preprocessing and feature engineering
+
+Minimum Qualifications:
+- 5 to 8 years of experience in Machine Learning or AI roles
+- Bachelor’s or Master’s degree in Computer Science or related field

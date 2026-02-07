@@ -1,0 +1,26 @@
+We are looking for a Senior Data Engineer with strong experience in building
+scalable data platforms.
+
+Required Skills:
+- Python
+- SQL
+- Apache Spark
+- Airflow
+- AWS
+- Data Modeling
+
+Minimum Experience:
+- 7 years in data engineering or related roles
+
+Maximum Experience:
+- 12 years in data engineering or related roles
+
+Nice to Have:
+- Kubernetes
+- Terraform
+- MLOps exposure
+
+Responsibilities:
+- Design and maintain ETL pipelines
+- Optimize large-scale data processing systems
+- Work with analytics and ML teams

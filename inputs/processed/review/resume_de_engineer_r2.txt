@@ -1,0 +1,21 @@
+Name: Aman Verma
+
+Summary:
+Data professional with exposure to analytics and engineering concepts.
+
+Skills:
+- Python (basic)
+- SQL
+- Excel
+- Power BI
+
+Experience:
+Data Analyst – Retail Firm (2019–Present)
+- Built reports and dashboards
+- Assisted engineering team occasionally
+
+Total Experience:
+- 9 years
+
+Relevant Experience:
+- 4 years
